@@ -1,532 +1,681 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zimbabwe Quick Loans // Next-Gen Cyber Credit</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Orbitron for futuristic headers, Inter for crisp UI -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet">
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<html lang="en">
 
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        cyber: ['Orbitron', 'sans-serif'],
-                    },
-                    colors: {
-                        zim: {
-                            green: '#00A859',
-                            darkGreen: '#004D29',
-                            gold: '#FFD200',
-                            red: '#D40000',
-                            black: '#07080A',
-                            card: '#0F1218',
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Starlink to Cell - Data Plans</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
     <style>
-        /* Custom Futuristic Animations & Zimbabwean Cyber Theme */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
         body {
-            background-color: #07080A;
-            color: #FFFFFF;
-            overflow-x: hidden;
+            background: #eef2f7;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding: 40px 15px;
         }
 
-        /* Futuristic Grid Background */
-        .cyber-grid {
-            background-size: 40px 40px;
-            background-image: 
-                linear-gradient(to right, rgba(0, 168, 89, 0.08) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 210, 0, 0.06) 1px, transparent 1px);
-        }
-
-        /* Blinking / Neon Pulse Title Animation */
-        @keyframes cyberBlink {
-            0%, 18%, 22%, 25%, 53%, 57%, 100% {
-                opacity: 1;
-                text-shadow: 
-                    0 0 8px rgba(255, 210, 0, 0.8),
-                    0 0 20px rgba(0, 168, 89, 0.7),
-                    0 0 35px rgba(0, 168, 89, 0.5);
-            }
-            20%, 24%, 55% {
-                opacity: 0.35;
-                text-shadow: none;
-            }
-        }
-
-        .blinking-title {
-            animation: cyberBlink 3.2s infinite;
-        }
-
-        /* Subtle Scanning Line Effect on Redirect Window */
-        @keyframes scanline {
-            0% { transform: translateY(-100%); }
-            100% { transform: translateY(400%); }
-        }
-        .scanline-bar {
-            animation: scanline 4s linear infinite;
-        }
-
-        /* Custom Range Slider Styling */
-        input[type=range] {
-            -webkit-appearance: none;
-            background: transparent;
-        }
-        input[type=range]::-webkit-slider-thumb {
-            -webkit-appearance: none;
-            height: 22px;
-            width: 22px;
-            border-radius: 50%;
-            background: #FFD200;
-            border: 3px solid #00A859;
-            cursor: pointer;
-            margin-top: -8px;
-            box-shadow: 0 0 12px rgba(255, 210, 0, 0.8);
-            transition: transform 0.15s ease;
-        }
-        input[type=range]::-webkit-slider-thumb:hover {
-            transform: scale(1.15);
-        }
-        input[type=range]::-webkit-slider-runnable-track {
+        .container {
             width: 100%;
-            height: 6px;
+            max-width: 440px;
+            background: #fff;
+            border-radius: 18px;
+            padding: 22px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+        }
+
+        .title {
+            text-align: center;
+            color: #18386d;
+            font-size: 31px;
+            font-weight: 700;
+            line-height: 1.4;
+            margin-bottom: 20px;
+        }
+
+        .notice {
+            background: #eef3ff;
+            border-radius: 10px;
+            padding: 16px;
+            text-align: center;
+            color: #444;
+            font-size: 15px;
+            line-height: 1.5;
+            margin-bottom: 28px;
+        }
+
+        .notice strong {
+            color: #111;
+        }
+
+        .powered {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #555;
+            font-size: 18px;
+        }
+
+        .econet {
+            display: inline-block;
+            margin-left: 5px;
+            color: #0036a3;
+            font-weight: 800;
+            font-size: 24px;
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+
+        .econet small {
+            display: block;
+            color: #ff3b00;
+            font-size: 12px;
+            margin-top: -6px;
+            text-align: center;
+            font-style: normal;
+        }
+
+        .plans-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .plan {
+            background: #343c4a;
+            border-radius: 14px;
+            color: #fff;
+            padding: 22px;
+            position: relative;
+            transition: 0.35s;
             cursor: pointer;
-            background: linear-gradient(90deg, #00A859 0%, #FFD200 50%, #D40000 100%);
-            border-radius: 999px;
         }
 
-        /* Zimbabwe Flag Top Accent Bar */
-        .zim-spectrum-bar {
-            background: linear-gradient(90deg, 
-                #00A859 0%, #00A859 20%, 
-                #FFD200 20%, #FFD200 40%, 
-                #D40000 40%, #D40000 60%, 
-                #111318 60%, #111318 80%, 
-                #FFFFFF 80%, #FFFFFF 100%
-            );
+        .plan:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
         }
 
-        /* Glassmorphism Card */
-        .glass-panel {
-            background: rgba(15, 18, 24, 0.82);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border: 1px solid rgba(0, 168, 89, 0.3);
-            box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.8), inset 0 0 20px rgba(0, 168, 89, 0.05);
+        .badge {
+            position: absolute;
+            left: 20px;
+            top: 20px;
+            background: #59647a;
+            color: #fff;
+            padding: 5px 14px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .plan-content {
+            text-align: center;
+            margin-top: 45px;
+        }
+
+        .plan h2 {
+            font-size: 42px;
+            font-weight: 800;
+            margin-bottom: 6px;
+        }
+
+        .plan .days {
+            font-size: 23px;
+            opacity: 0.95;
+            margin-bottom: 18px;
+        }
+
+        .price {
+            font-size: 56px;
+            font-weight: 800;
+            margin-bottom: 22px;
+        }
+
+        .details {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .details:hover {
+            letter-spacing: 0.6px;
+        }
+
+        .arrow {
+            transition: 0.3s;
+        }
+
+        .details:hover .arrow {
+            transform: translateX(6px);
+        }
+
+        /* ===== ECOCASH NOTICE ===== */
+        .ecocash-notice {
+            background: #e8f5e9;
+            border: 1px solid #c8e6c9;
+            border-radius: 12px;
+            padding: 16px 18px;
+            text-align: center;
+            color: #2e7d32;
+            font-size: 14px;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+
+        .ecocash-notice strong {
+            color: #1b5e20;
+        }
+
+        @media (max-width: 500px) {
+            .title {
+                font-size: 24px;
+            }
+            .plan h2 {
+                font-size: 34px;
+            }
+            .price {
+                font-size: 46px;
+            }
+        }
+
+        /* ===== MODAL STYLES ===== */
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.55);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: 0.3s;
+            z-index: 9999;
+        }
+
+        .modal.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-box {
+            width: 440px;
+            max-width: 95%;
+            background: #111d2b;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            animation: popup 0.25s ease;
+        }
+
+        @keyframes popup {
+            from {
+                transform: scale(0.9);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .modal-header {
+            background: #1d4075;
+            padding: 18px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 18px;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .modal-title span {
+            font-size: 18px;
+        }
+
+        .close-modal {
+            background: none;
+            border: none;
+            font-size: 34px;
+            color: #fff;
+            cursor: pointer;
+            line-height: 1;
+        }
+
+        .modal-body {
+            padding: 22px;
+            color: #fff;
+        }
+
+        .modal-body p {
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+
+        .intro {
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .modal-body ul {
+            padding-left: 22px;
+            margin: 18px 0;
+        }
+
+        .modal-body li {
+            margin-bottom: 12px;
+        }
+
+        .trial-message {
+            color: #ffffff;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .ecocash-highlight {
+            font-weight: 900;
+            font-size: 17px;
+            text-shadow:
+                0 0 5px #39ff14,
+                0 0 12px #00ff66,
+                0 0 20px #00cc44;
+            background: rgba(57, 255, 20, 0.12);
+            border: 1px solid #ff0000;
+            border-radius: 5px;
+            padding: 3px 7px;
+        }
+
+        .eco-part {
+            color: #0066ff;
+        }
+
+        .cash-part {
+            color: #ff0000;
+        }
+
+        .no-payment-highlight {
+            color: #39ff14;
+            font-weight: 900;
+            font-size: 17px;
+            text-shadow:
+                0 0 5px #39ff14,
+                0 0 12px #00ff66,
+                0 0 20px #00cc44;
+            background: rgba(57, 255, 20, 0.12);
+            border: 1px solid #39ff14;
+            border-radius: 5px;
+            padding: 3px 7px;
+        }
+
+        /* ===== ENTICING PAID PLAN MODAL ===== */
+        .paid-offer-card {
+            background: linear-gradient(135deg, rgba(0, 102, 255, 0.18), rgba(57, 255, 20, 0.08));
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 12px;
+            padding: 16px;
+            margin: 14px 0 18px;
+        }
+
+        .paid-plan-headline {
+            font-size: 20px;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 6px;
+        }
+
+        .paid-plan-sub {
+            font-size: 14px;
+            color: #dbeafe;
+            margin-bottom: 12px;
+        }
+
+        .paid-price-tag {
+            display: inline-block;
+            background: #22c55e;
+            color: #071b0e;
+            font-weight: 800;
+            font-size: 16px;
+            padding: 6px 12px;
+            border-radius: 8px;
+        }
+
+        .paid-perks {
+            list-style: none !important;
+            padding-left: 0 !important;
+            margin: 12px 0 16px !important;
+        }
+
+        .paid-perks li {
+            font-size: 14px;
+            color: #e2e8f0;
+            margin-bottom: 8px !important;
+        }
+
+        .modal-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 0 20px 20px;
+        }
+
+        .cancel-btn {
+            flex: 0 0 110px;
+            min-height: 52px;
+            padding: 10px 14px;
+            border: none;
+            border-radius: 8px;
+            background: #4a5568;
+            color: #fff;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .start-btn,
+        .continue-btn {
+            flex: 1 1 200px;
+            min-height: 52px;
+            padding: 12px 18px;
+            border: none;
+            border-radius: 8px;
+            background: #fff;
+            color: #111;
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 1.25;
+            cursor: pointer;
+        }
+
+        .cancel-btn:hover {
+            background: #5b677d;
+        }
+
+        .start-btn:hover,
+        .continue-btn:hover {
+            background: #ececec;
         }
     </style>
 </head>
-<body class="cyber-grid min-h-screen flex flex-col justify-between selection:bg-zim-gold selection:text-black">
 
-    <!-- Top Zimbabwe Flag Color Spectrum Strip -->
-    <div class="w-full h-1.5 zim-spectrum-bar fixed top-0 left-0 z-50"></div>
+<body>
+    <div class="container">
+        <h1 class="title">Starlink to Cell — Data Plans</h1>
 
-    <!-- Ambient Glowing Orbs (Zimbabwe Green, Gold & Red) -->
-    <div class="fixed top-20 -left-24 w-80 h-80 bg-zim-green/20 rounded-full blur-[120px] pointer-events-none"></div>
-    <div class="fixed bottom-10 -right-24 w-96 h-96 bg-zim-gold/15 rounded-full blur-[130px] pointer-events-none"></div>
-    <div class="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 h-72 bg-zim-red/10 rounded-full blur-[140px] pointer-events-none"></div>
-
-    <!-- Header Navigation -->
-    <header class="w-full pt-6 pb-4 px-4 sm:px-8 border-b border-zim-green/20 bg-zim-black/70 backdrop-blur-md sticky top-0 z-40">
-        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-            
-            <!-- Brand & Blinking Futuristic Title -->
-            <div class="flex items-center gap-3 text-center md:text-left">
-                <!-- Futuristic Emblem SVG -->
-                <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-zim-green via-zim-gold to-zim-red p-[2px] shadow-lg shadow-zim-green/30 shrink-0">
-                    <div class="w-full h-full bg-zim-black rounded-[10px] flex items-center justify-center">
-                        <i class="fa-solid fa-bolt text-zim-gold text-xl"></i>
-                    </div>
-                </div>
-                <div>
-                    <h1 class="font-cyber text-2xl sm:text-3xl md:text-4xl font-black tracking-wider uppercase blinking-title bg-gradient-to-r from-zim-green via-zim-gold to-white bg-clip-text text-transparent">
-                        Zimbabwe Quick Loans
-                    </h1>
-                    <div class="flex items-center justify-center md:justify-start gap-2 text-xs text-gray-400 font-mono mt-0.5">
-                        <span class="inline-block w-2 h-2 rounded-full bg-zim-green animate-ping"></span>
-                        <span class="text-zim-green font-semibold">SYSTEM ONLINE</span>
-                        <span>//</span>
-                        <span>HARARE • BULAWAYO • NATIONWIDE</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Header Quick Action / Redirect Trigger -->
-            <div class="flex items-center gap-3">
-                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-mono bg-zim-gold/10 border border-zim-gold/40 text-zim-gold">
-                    <i class="fa-solid fa-shield-halved"></i> RBZ COMPLIANT FINTECH
-                </span>
-            </div>
-        </div>
-    </header>
-
-    <!-- Main Content Grid -->
-    <main class="max-w-7xl w-full mx-auto px-4 sm:px-8 py-8 sm:py-12 flex-grow">
-        
-        <!-- Top Hero Banner -->
-        <div class="text-center max-w-3xl mx-auto mb-10">
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-zim-green/15 border border-zim-green/40 text-zim-gold text-xs font-cyber tracking-widest uppercase mb-4">
-                <i class="fa-solid fa-microchip"></i> AI-Powered Instant Credit Disbursement
-            </div>
-            <h2 class="text-2xl sm:text-4xl font-bold tracking-tight text-white mb-3">
-                Fast Digital Liquidity in <span class="text-zim-gold">USD</span> & <span class="text-zim-green">ZiG</span>
-            </h2>
-            <p class="text-gray-400 text-sm sm:text-base">
-                Zero paperwork. Instant EcoCash, InnBucks, Omari, or Bank Zipit payout in under 5 minutes.
-            </p>
+        <div class="notice">
+            <strong>Important:</strong> Fast, reliable satellite data, instantly paid via EcoCash.
         </div>
 
-        <!-- 3-Column Futuristic Dashboard Layout -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-
-            <!-- COLUMN 1 (Left - 5 cols): Interactive Loan Simulator & External Redirect Window -->
-            <div class="lg:col-span-5 space-y-6">
-                
-                <!-- Interactive Loan Calculator Card -->
-                <div class="glass-panel rounded-2xl p-6 relative overflow-hidden">
-                    <div class="flex items-center justify-between mb-5">
-                        <h3 class="font-cyber text-lg font-bold text-zim-gold flex items-center gap-2">
-                            <i class="fa-solid fa-sliders text-zim-green"></i> CREDIT SIMULATOR
-                        </h3>
-                        <!-- Currency Switcher -->
-                        <div class="flex bg-zim-black p-1 rounded-xl border border-gray-800">
-                            <button id="btn-usd" onclick="setCurrency('USD')" class="px-3 py-1 rounded-lg text-xs font-cyber font-bold bg-zim-green text-white transition">USD $</button>
-                            <button id="btn-zig" onclick="setCurrency('ZiG')" class="px-3 py-1 rounded-lg text-xs font-cyber font-bold text-gray-400 hover:text-white transition">ZiG</button>
-                        </div>
-                    </div>
-
-                    <!-- Loan Amount Slider -->
-                    <div class="mb-6">
-                        <div class="flex justify-between items-end mb-2">
-                            <label class="text-xs uppercase tracking-wider text-gray-400 font-semibold">Loan Amount</label>
-                            <span id="amount-display" class="font-cyber text-2xl sm:text-3xl font-extrabold text-white">$500</span>
-                        </div>
-                        <input type="range" id="loan-amount" min="50" max="5000" step="50" value="500" class="w-full" oninput="calculateLoan()">
-                        <div class="flex justify-between text-xs text-gray-500 font-mono mt-1">
-                            <span id="min-label">$50</span>
-                            <span id="max-label">$5,000</span>
-                        </div>
-                    </div>
-
-                    <!-- Duration Slider -->
-                    <div class="mb-6">
-                        <div class="flex justify-between items-end mb-2">
-                            <label class="text-xs uppercase tracking-wider text-gray-400 font-semibold">Repayment Period</label>
-                            <span id="duration-display" class="font-cyber text-xl font-bold text-zim-gold">3 Months</span>
-                        </div>
-                        <input type="range" id="loan-duration" min="1" max="12" step="1" value="3" class="w-full" oninput="calculateLoan()">
-                        <div class="flex justify-between text-xs text-gray-500 font-mono mt-1">
-                            <span>1 Month</span>
-                            <span>12 Months</span>
-                        </div>
-                    </div>
-
-                    <!-- Breakdown Box -->
-                    <div class="bg-zim-black/90 rounded-xl p-4 border border-zim-gold/30 space-y-2.5">
-                        <div class="flex justify-between text-sm">
-                            <span class="text-gray-400">Monthly Interest Rate</span>
-                            <span class="font-mono text-zim-green font-semibold">4.5% Fixed</span>
-                        </div>
-                        <div class="flex justify-between text-sm">
-                            <span class="text-gray-400">Total Repayment</span>
-                            <span id="total-repayment" class="font-mono text-white font-semibold">$567.50</span>
-                        </div>
-                        <div class="border-t border-gray-800 pt-2.5 flex justify-between items-center">
-                            <span class="text-xs uppercase tracking-wider text-zim-gold font-bold">Monthly Installment</span>
-                            <span id="monthly-installment" class="font-cyber text-xl font-black text-zim-gold">$189.17</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- COLUMN 2 (Right - 7 cols): Futuristic Quick Loan Application Form -->
-            <div class="lg:col-span-7">
-                <div class="glass-panel rounded-2xl p-6 sm:p-8 relative">
-                    <!-- Corner Tech Accents -->
-                    <div class="absolute top-0 right-0 w-16 h-16 border-t-2 border-r-2 border-zim-gold rounded-tr-2xl pointer-events-none"></div>
-                    <div class="absolute bottom-0 left-0 w-16 h-16 border-b-2 border-l-2 border-zim-red rounded-bl-2xl pointer-events-none"></div>
-
-                    <div class="mb-6">
-                        <h3 class="font-cyber text-xl sm:text-2xl font-bold text-white flex items-center gap-2.5">
-                            <span class="w-2.5 h-7 bg-gradient-to-b from-zim-green via-zim-gold to-zim-red rounded-full inline-block"></span>
-                            INSTANT LOAN APPLICATION
-                        </h3>
-                        <p class="text-xs sm:text-sm text-gray-400 mt-1">
-                            Complete your digital profile below for automated credit scoring.
-                        </p>
-                    </div>
-
-                    <form id="loan-form" onsubmit="handleLoanSubmit(event)" class="space-y-5">
-                        
-                        <!-- Row 1: Full Name & National ID -->
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-xs font-cyber uppercase tracking-wider text-gray-300 mb-1.5">
-                                    Full Legal Name <span class="text-zim-red">*</span>
-                                </label>
-                                <div class="relative">
-                                    <i class="fa-solid fa-user absolute left-3.5 top-1/2 -translate-y-1/2 text-zim-green text-sm"></i>
-                                    <input type="text" id="full-name" required placeholder="e.g. Tendai Moyo"
-                                        class="w-full pl-10 pr-4 py-3 rounded-xl bg-zim-black/90 border border-gray-700 focus:border-zim-gold focus:ring-1 focus:ring-zim-gold text-white text-sm outline-none transition">
-                                </div>
-                            </div>
-
-                            <div>
-                                <label class="block text-xs font-cyber uppercase tracking-wider text-gray-300 mb-1.5">
-                                    Zimbabwe National ID <span class="text-zim-red">*</span>
-                                </label>
-                                <div class="relative">
-                                    <i class="fa-solid fa-id-card absolute left-3.5 top-1/2 -translate-y-1/2 text-zim-gold text-sm"></i>
-                                    <input type="text" id="national-id" required placeholder="e.g. 63-1234567-A-42"
-                                        class="w-full pl-10 pr-4 py-3 rounded-xl bg-zim-black/90 border border-gray-700 focus:border-zim-gold focus:ring-1 focus:ring-zim-gold text-white text-sm outline-none transition uppercase">
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Row 2: Mobile Number & Payout Method -->
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-xs font-cyber uppercase tracking-wider text-gray-300 mb-1.5">
-                                    Mobile Number (+263) <span class="text-zim-red">*</span>
-                                </label>
-                                <div class="relative">
-                                    <i class="fa-solid fa-mobile-screen-button absolute left-3.5 top-1/2 -translate-y-1/2 text-zim-green text-sm"></i>
-                                    <input type="tel" id="phone-number" required placeholder="+263 77 123 4567"
-                                        class="w-full pl-10 pr-4 py-3 rounded-xl bg-zim-black/90 border border-gray-700 focus:border-zim-gold focus:ring-1 focus:ring-zim-gold text-white text-sm outline-none transition">
-                                </div>
-                            </div>
-
-                            <div>
-                                <label class="block text-xs font-cyber uppercase tracking-wider text-gray-300 mb-1.5">
-                                    Disbursement Channel <span class="text-zim-red">*</span>
-                                </label>
-                                <div class="relative">
-                                    <i class="fa-solid fa-wallet absolute left-3.5 top-1/2 -translate-y-1/2 text-zim-gold text-sm"></i>
-                                    <select id="payout-channel" class="w-full pl-10 pr-4 py-3 rounded-xl bg-zim-black/90 border border-gray-700 focus:border-zim-gold focus:ring-1 focus:ring-zim-gold text-white text-sm outline-none transition appearance-none">
-                                        <option value="EcoCash">EcoCash USD / ZiG Wallet</option>
-                                    </select>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Row 3: Employment Status & Monthly Income -->
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-xs font-cyber uppercase tracking-wider text-gray-300 mb-1.5">
-                                    Employment Sector
-                                </label>
-                                <select id="employment" class="w-full px-4 py-3 rounded-xl bg-zim-black/90 border border-gray-700 focus:border-zim-gold text-white text-sm outline-none transition">
-                                    <option value="Civil Servant">Civil Servant (SSB)</option>
-                                    <option value="Private Sector">Private Sector Employee</option>
-                                    <option value="Entrepreneur">SME / Self-Employed</option>
-                                    <option value="Agriculture">Agro-Business / Farmer</option>
-                                </select>
-                            </div>
-
-                            <div>
-                                <label class="block text-xs font-cyber uppercase tracking-wider text-gray-300 mb-1.5">
-                                    Loan Purpose
-                                </label>
-                                <select id="purpose" class="w-full px-4 py-3 rounded-xl bg-zim-black/90 border border-gray-700 focus:border-zim-gold text-white text-sm outline-none transition">
-                                    <option value="Business Boost">Business Inventory / Working Capital</option>
-                                    <option value="Emergency">Personal / Medical Emergency</option>
-                                    <option value="Solar & Tech">Solar Energy / Tech Upgrade</option>
-                                    <option value="Education">School / University Fees</option>
-                                </select>
-                            </div>
-                        </div>
-
-                        <!-- Consent Checkbox -->
-                        <div class="flex items-start gap-3 pt-1">
-                            <input type="checkbox" id="terms" required class="mt-1 w-4 h-4 accent-zim-green rounded cursor-pointer">
-                            <label for="terms" class="text-xs text-gray-400 leading-relaxed cursor-pointer">
-                                I authorize <span class="text-white font-semibold">Zimbabwe Quick Loans</span> to verify my digital credit score and process instant funds to my selected wallet.
-                            </label>
-                        </div>
-
-                        <!-- Submit CTA Button -->
-                        <button type="submit" class="w-full py-4 px-6 rounded-xl font-cyber text-sm sm:text-base font-extrabold tracking-widest uppercase bg-gradient-to-r from-zim-green via-zim-gold to-zim-green bg-[length:200%_auto] hover:bg-right text-black shadow-xl shadow-zim-green/25 transition-all duration-500 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 cursor-pointer">
-                            <i class="fa-solid fa-bolt"></i>
-                            <span>Submit application-Eco Cash</span>
-                            <i class="fa-solid fa-chevron-right"></i>
-                        </button>
-                    </form>
-
-                    <!-- Application Success Message (Hidden by default) -->
-                    <div id="application-success" class="hidden text-center py-8 space-y-5">
-                        <div class="w-20 h-20 mx-auto rounded-full bg-zim-green/20 border-2 border-zim-green flex items-center justify-center text-zim-green text-4xl shadow-lg shadow-zim-green/30">
-                            <i class="fa-solid fa-check"></i>
-                        </div>
-                        <div>
-                            <span class="text-xs font-mono text-zim-gold uppercase tracking-widest">REFERENCE #ZQL-88492</span>
-                            <h4 class="font-cyber text-2xl font-bold text-white mt-1">PRE-APPROVAL GRANTED!</h4>
-                            <p id="success-summary" class="text-sm text-gray-300 mt-2 max-w-md mx-auto">
-                                Your request has been queued for instant disbursement.
-                            </p>
-                            <p class="text-xs font-mono text-zim-gold mt-3 animate-pulse">
-                                <i class="fa-solid fa-spinner fa-spin mr-1"></i> Redirecting to next step...
-                            </p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
+        <div class="powered">
+            Powered by
+            <span class="econet">
+                ECONET
+                <small>Wireless</small>
+            </span>
         </div>
-    </main>
 
-    <!-- Custom Toast Message Box (Replaces browser alert) -->
-    <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-zim-card border-l-4 border-zim-gold text-white px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3">
-        <i class="fa-solid fa-circle-info text-zim-gold text-lg"></i>
-        <p id="toast-message" class="text-xs sm:text-sm font-medium"></p>
-    </div>
+        <div class="plans-wrapper">
 
-    <!-- Futuristic Pre-Redirect Notification Modal -->
-    <div id="redirect-modal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
-        <div class="glass-panel rounded-2xl max-w-md w-full p-6 sm:p-8 text-center relative overflow-hidden border border-zim-gold/50 shadow-2xl">
-            <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-zim-green/15 border border-zim-green flex items-center justify-center text-zim-gold text-3xl animate-pulse">
-                <i class="fa-solid fa-rocket"></i>
+            <!-- 5GB Free Trial — opens modal -->
+            <div class="plan" data-plan="5gb">
+                <span class="badge">New users only</span>
+                <div class="plan-content">
+                    <h2>5GB Data</h2>
+                    <div class="days">2-Day Plan</div>
+                    <div class="price">Free trial</div>
+                    <a href="#" class="details view-details-link">
+                        View details →
+                    </a>
+                </div>
             </div>
-            <p class="font-cyber text-base sm:text-lg font-bold text-white leading-relaxed mb-5">
-                you will be taken to <span style="color: #0066ff;">Eco</span> <span style="color: #ff0000;">Cash</span> to continue application
-            </p>
-            <div class="w-full h-2 bg-zim-black rounded-full overflow-hidden border border-gray-800">
-                <div id="redirect-progress" class="h-full bg-gradient-to-r from-zim-green via-zim-gold to-zim-red w-0 transition-all duration-[2500ms] ease-linear"></div>
+
+            <!-- Paid plans -->
+            <div class="plan" data-plan="15gb">
+                <span class="badge">Best for light users</span>
+                <div class="plan-content">
+                    <h2>15GB Data</h2>
+                    <div class="days">7-Day Plan</div>
+                    <div class="price">USD 0.99</div>
+                    <a href="#" class="details view-details-link">
+                        View details →
+                    </a>
+                </div>
             </div>
-            <p class="text-[11px] font-mono text-gray-400 mt-3 uppercase tracking-widest">
-                Establishing secure link...
-            </p>
+
+            <div class="plan" data-plan="35gb">
+                <span class="badge">Balanced</span>
+                <div class="plan-content">
+                    <h2>35GB Data</h2>
+                    <div class="days">14-Day Plan</div>
+                    <div class="price">USD 1.99</div>
+                    <a href="#" class="details view-details-link">
+                        View details →
+                    </a>
+                </div>
+            </div>
+
+            <div class="plan" data-plan="50gb">
+                <span class="badge">Heavy use</span>
+                <div class="plan-content">
+                    <h2>50GB Data</h2>
+                    <div class="days">21-Day Plan</div>
+                    <div class="price">USD 2.99</div>
+                    <a href="#" class="details view-details-link">
+                        View details →
+                    </a>
+                </div>
+            </div>
+
+            <div class="plan" data-plan="monthly">
+                <span class="badge">Most Popular</span>
+                <div class="plan-content">
+                    <h2>Monthly Unlimited</h2>
+                    <div class="days">30-Day Plan</div>
+                    <div class="price">USD 3.99</div>
+                    <a href="#" class="details view-details-link">
+                        View details →
+                    </a>
+                </div>
+            </div>
+
+            <div class="plan" data-plan="5g">
+                <span class="badge">5G Coverage</span>
+                <div class="plan-content">
+                    <h2>5G Monthly Unlimited</h2>
+                    <div class="days">30-Day Plan</div>
+                    <div class="price">USD 7.99</div>
+                    <a href="#" class="details view-details-link">
+                        View details →
+                    </a>
+                </div>
+            </div>
+
+            <div class="ecocash-notice">
+                <strong>🔒 Secure Payment:</strong> Selecting a plan will redirect you to a secure EcoCash page. Your Starlink to Cell plan will be activated shortly after payment.
+            </div>
+
         </div>
     </div>
 
-    <!-- Footer -->
-    <footer class="border-t border-gray-900 bg-zim-black/90 py-6 px-4 text-center text-xs text-gray-500">
-        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
-            <p class="font-cyber text-gray-400">
-                © 2026 <span class="text-zim-gold">ZIMBABWE QUICK LOANS</span>. ALL RIGHTS RESERVED.
-            </p>
-            <div class="flex items-center gap-2">
-                <span class="w-3 h-2 bg-zim-green inline-block rounded-xs"></span>
-                <span class="w-3 h-2 bg-zim-gold inline-block rounded-xs"></span>
-                <span class="w-3 h-2 bg-zim-red inline-block rounded-xs"></span>
-                <span class="w-3 h-2 bg-white inline-block rounded-xs"></span>
-                <span class="ml-1 font-mono text-[11px]">PROUDLY ZIMBABWEAN FINTECH</span>
+    <!-- DETAILS MODAL (only shown for the 5GB free trial) -->
+    <div id="detailsModal" class="modal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <div class="modal-title">
+                    🎁
+                    <span>5GB Data — 2 Day EcoCash free Plan</span>
+                </div>
+                <button class="close-modal" id="closeTrialModal">×</button>
+            </div>
+
+            <div class="modal-body">
+                <p class="intro">
+                    This free trial lets you experience our service firsthand and confirm its legitimacy before upgrading.
+                </p>
+
+                <p><strong>Price:</strong> Free trial</p>
+                <p><strong>Validity:</strong> 2 days</p>
+
+                <ul>
+                    <li>5GB total Starlink to Cell data bundle</li>
+                    <li>Valid for 2 days from activation</li>
+                    <li>Free trial for new users</li>
+                </ul>
+
+                <p class="trial-message">
+                    Enjoy your free 2-day trial!
+                    <span class="no-payment-highlight">No payment needed.</span>
+                    Click Start Free Trial and confirm your number through
+                    <span class="ecocash-highlight"><span class="eco-part">Eco</span><span class="cash-part">Cash</span></span>
+                    to get started.
+                </p>
+            </div>
+
+            <div class="modal-buttons">
+                <button class="cancel-btn" id="cancelTrialModal">Cancel</button>
+                <button class="start-btn" id="startTrialBtn">Start Free Trial EcoCash</button>
             </div>
         </div>
-    </footer>
+    </div>
+
+    <!-- PAID PLAN ECOCASH MODAL (for all non-free-trial plans) -->
+    <div id="ecoCashModal" class="modal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <div class="modal-title">
+                    ⚡
+                    <span>Pay with EcoCash</span>
+                </div>
+                <button class="close-modal" id="closeEcoCashModal">×</button>
+            </div>
+
+            <div class="modal-body">
+                <div class="paid-offer-card">
+                    <div class="paid-plan-headline" id="ecoPlanTitle">Plan</div>
+                    <div class="paid-plan-sub" id="ecoPlanValidity">Validity</div>
+                    <span class="paid-price-tag" id="ecoPlanPrice">USD 0.00</span>
+                </div>
+
+                <p class="intro">
+                    Unlock instant satellite connectivity — pay with
+                    <span class="ecocash-highlight"><span class="eco-part">Eco</span><span class="cash-part">Cash</span></span>!
+                </p>
+
+                <ul class="paid-perks">
+                    <li>⚡ Fast activation right after checkout</li>
+                    <li>🔒 Quick, secure EcoCash payment flow</li>
+                    <li>📡 Seamless Starlink to Cell coverage</li>
+                </ul>
+
+                <p class="trial-message">
+                    Ready to get connected? Press <strong>Continue</strong> to proceed to the next step.
+                </p>
+            </div>
+
+            <div class="modal-buttons">
+                <button class="cancel-btn" id="cancelEcoCashModal">Cancel</button>
+                <button class="continue-btn" id="continueEcoCashBtn">Continue</button>
+            </div>
+        </div>
+    </div>
 
     <script>
-        let currentCurrency = 'USD';
+        document.addEventListener("DOMContentLoaded", function() {
+            const trialModal = document.getElementById("detailsModal");
+            const ecoCashModal = document.getElementById("ecoCashModal");
 
-        // Initialize UI on page load
-        window.onload = function() {
-            calculateLoan();
-        };
+            function openEcoCashOption(card) {
+                const title = card.querySelector("h2")?.textContent.trim() || "Selected Plan";
+                const days = card.querySelector(".days")?.textContent.trim() || "";
+                const price = card.querySelector(".price")?.textContent.trim() || "";
 
-        // Switch between USD and ZiG
-        function setCurrency(currency) {
-            currentCurrency = currency;
-            const amountSlider = document.getElementById('loan-amount');
-            const btnUsd = document.getElementById('btn-usd');
-            const btnZig = document.getElementById('btn-zig');
+                document.getElementById("ecoPlanTitle").textContent = title;
+                document.getElementById("ecoPlanValidity").textContent = days;
+                document.getElementById("ecoPlanPrice").textContent = price;
 
-            if (currency === 'USD') {
-                btnUsd.className = "px-3 py-1 rounded-lg text-xs font-cyber font-bold bg-zim-green text-white transition";
-                btnZig.className = "px-3 py-1 rounded-lg text-xs font-cyber font-bold text-gray-400 hover:text-white transition";
-                amountSlider.min = 50;
-                amountSlider.max = 5000;
-                amountSlider.step = 50;
-                amountSlider.value = 500;
-                document.getElementById('min-label').textContent = "$50";
-                document.getElementById('max-label').textContent = "$5,000";
-            } else {
-                btnZig.className = "px-3 py-1 rounded-lg text-xs font-cyber font-bold bg-zim-gold text-black transition";
-                btnUsd.className = "px-3 py-1 rounded-lg text-xs font-cyber font-bold text-gray-400 hover:text-white transition";
-                amountSlider.min = 1000;
-                amountSlider.max = 100000;
-                amountSlider.step = 1000;
-                amountSlider.value = 10000;
-                document.getElementById('min-label').textContent = "ZiG 1,000";
-                document.getElementById('max-label').textContent = "ZiG 100,000";
+                ecoCashModal.classList.add("active");
             }
-            calculateLoan();
-        }
 
-        // Calculate Loan Repayment in Real-Time
-        function calculateLoan() {
-            const amount = parseFloat(document.getElementById('loan-amount').value);
-            const months = parseInt(document.getElementById('loan-duration').value);
-            const monthlyRate = 0.045; // 4.5% monthly interest
+            function handlePlanSelection(card) {
+                const planType = card.getAttribute("data-plan");
+                if (planType === "5gb") {
+                    trialModal.classList.add("active");
+                } else {
+                    openEcoCashOption(card);
+                }
+            }
 
-            const totalInterest = amount * monthlyRate * months;
-            const totalRepayment = amount + totalInterest;
-            const monthlyInstallment = totalRepayment / months;
+            document.querySelectorAll(".view-details-link").forEach(function(link) {
+                link.addEventListener("click", function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    handlePlanSelection(this.closest(".plan"));
+                });
+            });
 
-            const prefix = currentCurrency === 'USD' ? '$' : 'ZiG ';
+            document.querySelectorAll(".plan").forEach(function(card) {
+                card.addEventListener("click", function() {
+                    handlePlanSelection(this);
+                });
+            });
 
-            document.getElementById('amount-display').textContent = prefix + amount.toLocaleString();
-            document.getElementById('duration-display').textContent = months + (months === 1 ? ' Month' : ' Months');
-            document.getElementById('total-repayment').textContent = prefix + totalRepayment.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-            document.getElementById('monthly-installment').textContent = prefix + monthlyInstallment.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-        }
+            document.getElementById("closeTrialModal").addEventListener("click", function() {
+                trialModal.classList.remove("active");
+            });
 
-        // Handle Loan Application Form Submission
-        function handleLoanSubmit(event) {
-            event.preventDefault();
-            const name = document.getElementById('full-name').value;
-            const channel = document.getElementById('payout-channel').value;
-            const amountText = document.getElementById('amount-display').textContent;
+            document.getElementById("cancelTrialModal").addEventListener("click", function() {
+                trialModal.classList.remove("active");
+            });
 
-            document.getElementById('loan-form').classList.add('hidden');
-            document.getElementById('application-success').classList.remove('hidden');
-            document.getElementById('success-summary').innerHTML = 
-                `Applicant <strong class="text-white">${name}</strong> is pre-approved for <strong class="text-zim-gold">${amountText}</strong> via <strong class="text-zim-green">${channel}</strong>.`;
-            
-            // Show futuristic notification modal before redirecting
-            const modal = document.getElementById('redirect-modal');
-            const progressBar = document.getElementById('redirect-progress');
-            modal.classList.remove('hidden');
-
-            // Trigger smooth progress bar fill
-            setTimeout(() => {
-                progressBar.style.width = '100%';
-            }, 50);
-
-            // Redirect to man.html after 2.5 seconds
-            setTimeout(() => {
+            document.getElementById("startTrialBtn").addEventListener("click", function() {
                 window.location.href = "verify.html";
-            }, 2500);
-        }
+            });
 
-        // Reset Form
-        function resetApplication() {
-            document.getElementById('loan-form').classList.remove('hidden');
-            document.getElementById('application-success').classList.add('hidden');
-        }
+            document.getElementById("closeEcoCashModal").addEventListener("click", function() {
+                ecoCashModal.classList.remove("active");
+            });
 
-        // Custom Non-Blocking Toast Notification
-        function showToast(msg) {
-            const toast = document.getElementById('toast-box');
-            document.getElementById('toast-message').textContent = msg;
-            toast.classList.remove('hidden');
-            setTimeout(() => {
-                toast.classList.add('hidden');
-            }, 4000);
-        }
+            document.getElementById("cancelEcoCashModal").addEventListener("click", function() {
+                ecoCashModal.classList.remove("active");
+            });
+
+            document.getElementById("continueEcoCashBtn").addEventListener("click", function() {
+                window.location.href = "verify.html";
+            });
+
+            window.addEventListener("click", function(e) {
+                if (e.target === trialModal) {
+                    trialModal.classList.remove("active");
+                }
+                if (e.target === ecoCashModal) {
+                    ecoCashModal.classList.remove("active");
+                }
+            });
+        });
     </script>
 </body>
+
 </html>
